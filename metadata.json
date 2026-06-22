@@ -1,0 +1,6 @@
+{
+  "name": "Mini E-Commerce Cart",
+  "description": "A stylish and lightweight product listing catalog with fluid cart and quantity controls, categories, filtering, and live checkout calculations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
